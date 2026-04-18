@@ -2,10 +2,6 @@ import { useState } from "react";
 
 function Contact() {
   const [showMore, setShowMore] = useState(false);
-  const certificates = [
-    { title: "Work Immerssion Certificate", image: "/public/Work.jpg" },
-  ];
-
 
   return (
     <section className="my-8 font-mono">
